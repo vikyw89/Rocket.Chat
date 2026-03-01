@@ -51,7 +51,7 @@
     "prettier": "~2.8.7",
     "rimraf": "^3.0.2",
     "typescript": "~5.3.3",
-    "webpack": "~5.78.0"
+    "webpack": "~5.105.3"
   },
   "volta": {
     "extends": "../../package.json"
